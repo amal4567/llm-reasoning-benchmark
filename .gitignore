@@ -151,6 +151,7 @@ activemq-data/
 
 # Environments
 .env
+.env.*
 .envrc
 .venv
 env/
@@ -158,7 +159,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
-
+!.env.example
 # Spyder project settings
 .spyderproject
 .spyproject
@@ -218,3 +219,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated data
+results/*
+!results/.gitkeep
+
+# OS and IDE
+.DS_Store
+.vscode/
