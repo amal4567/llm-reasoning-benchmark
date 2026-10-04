@@ -1,0 +1,66 @@
+
+[
+  {
+    "id": "M001",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "question": "What is 15 + 27?",
+    "expected_answer": "42"
+  },
+  {
+    "id": "M002",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "question": "What is 12 multiplied by 8?",
+    "expected_answer": "96"
+  },
+  {
+    "id": "M003",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "A book costs $20. Its price increases by 10%. What is the new price in dollars?",
+    "expected_answer": "22"
+  },
+  {
+    "id": "L001",
+    "category": "logic",
+    "difficulty": "easy",
+    "question": "Ahmed is older than Sara. Sara is older than Ali. Who is the youngest?",
+    "expected_answer": "Ali"
+  },
+  {
+    "id": "L002",
+    "category": "logic",
+    "difficulty": "easy",
+    "question": "All roses are flowers. Are all roses flowers? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L003",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "If A is greater than B, and B is greater than C, is A greater than C? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "C001",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "Where should you store ice cream to prevent it from melting: freezer or oven?",
+    "expected_answer": "freezer"
+  },
+  {
+    "id": "C002",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "What do people normally use to cut paper: scissors or a pillow?",
+    "expected_answer": "scissors"
+  },
+  {
+    "id": "C003",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "If it starts raining heavily while you are outside, which object helps keep you dry: an umbrella or a notebook?",
+    "expected_answer": "umbrella"
+  }
+]
