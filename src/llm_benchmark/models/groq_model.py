@@ -1,7 +1,9 @@
 import time
 import requests
 
-from llm_benchmark.config import GROQ_API_KEY
+from llm_benchmark.config import (
+    GROQ_API_KEY,
+)
 
 from llm_benchmark.models.base import (
     BaseLLM,
@@ -11,11 +13,26 @@ from llm_benchmark.models.base import (
 
 class GroqModel(BaseLLM):
     """
-    Generic client for models hosted on Groq.
+    Groq model wrapper.
+
+    Includes retry handling for temporary API errors
+    such as rate limits and server-side failures.
     """
 
-    def __init__(self, model: str):
+    RETRYABLE_STATUS_CODES = {
+        429,
+        500,
+        502,
+        503,
+        504,
+    }
 
+    MAX_ATTEMPTS = 4
+
+    def __init__(
+        self,
+        model: str,
+    ):
         if not GROQ_API_KEY:
             raise ValueError(
                 "GROQ_API_KEY is missing"
@@ -24,8 +41,38 @@ class GroqModel(BaseLLM):
         self.model = model
 
         self.url = (
-            "https://api.groq.com/openai/v1/"
-            "chat/completions"
+            "https://api.groq.com/"
+            "openai/v1/chat/completions"
+        )
+
+    @staticmethod
+    def _get_retry_delay(
+        response: requests.Response,
+        attempt: int,
+    ) -> float:
+        """
+        Determine how long to wait before retrying.
+
+        Priority:
+        1. Retry-After header returned by the API.
+        2. Exponential backoff.
+        """
+
+        retry_after = response.headers.get(
+            "Retry-After"
+        )
+
+        if retry_after:
+            try:
+                return max(
+                    float(retry_after),
+                    0.0,
+                )
+            except ValueError:
+                pass
+
+        return float(
+            2 ** attempt
         )
 
     def generate(
@@ -33,10 +80,18 @@ class GroqModel(BaseLLM):
         system_prompt: str,
         user_prompt: str,
     ) -> LLMResponse:
+        """
+        Send a prompt through Groq and return
+        a standardized LLMResponse.
+        """
 
         headers = {
-            "Authorization": f"Bearer {GROQ_API_KEY}",
-            "Content-Type": "application/json",
+            "Authorization": (
+                f"Bearer {GROQ_API_KEY}"
+            ),
+            "Content-Type": (
+                "application/json"
+            ),
         }
 
         payload = {
@@ -54,12 +109,14 @@ class GroqModel(BaseLLM):
             "max_completion_tokens": 512,
         }
 
-        max_attempts = 3
+        # Measure the complete model call,
+        # including retries and waiting time.
+        total_start = time.perf_counter()
 
-        for attempt in range(1, max_attempts + 1):
-
-            start = time.perf_counter()
-
+        for attempt in range(
+            1,
+            self.MAX_ATTEMPTS + 1,
+        ):
             response = requests.post(
                 self.url,
                 headers=headers,
@@ -67,69 +124,87 @@ class GroqModel(BaseLLM):
                 timeout=90,
             )
 
-            latency = time.perf_counter() - start
+            # =================================================
+            # SUCCESS
+            # =================================================
 
-            # Temporary API problems:
-            # 429 = rate limit
-            # 500 = internal server error
-            # 502 = bad gateway
-            # 503 = service unavailable / over capacity
-            retryable_status_codes = {
-                429,
-                500,
-                502,
-                503,
-            }
+            if response.ok:
+                total_latency = (
+                    time.perf_counter()
+                    - total_start
+                )
 
-            if (
+                data = response.json()
+
+                answer = (
+                    data["choices"][0]
+                    ["message"]
+                    .get("content")
+                    or ""
+                )
+
+                usage = data.get(
+                    "usage",
+                    {},
+                )
+
+                return LLMResponse(
+                    provider="groq",
+                    model=self.model,
+                    answer=answer.strip(),
+                    latency=round(
+                        total_latency,
+                        3,
+                    ),
+                    input_tokens=usage.get(
+                        "prompt_tokens"
+                    ),
+                    output_tokens=usage.get(
+                        "completion_tokens"
+                    ),
+                )
+
+            # =================================================
+            # RETRYABLE ERROR
+            # =================================================
+
+            should_retry = (
                 response.status_code
-                in retryable_status_codes
-                and attempt < max_attempts
-            ):
+                in self.RETRYABLE_STATUS_CODES
+                and attempt < self.MAX_ATTEMPTS
+            )
 
-                wait_time = 2 ** attempt
+            if should_retry:
+                wait_time = (
+                    self._get_retry_delay(
+                        response,
+                        attempt,
+                    )
+                )
 
                 print(
                     f"Groq temporary error "
                     f"({response.status_code}). "
-                    f"Retry {attempt}/{max_attempts - 1} "
-                    f"in {wait_time}s..."
+                    f"Attempt "
+                    f"{attempt}/"
+                    f"{self.MAX_ATTEMPTS}. "
+                    f"Retrying in "
+                    f"{wait_time} seconds..."
                 )
 
-                time.sleep(wait_time)
+                time.sleep(
+                    wait_time
+                )
 
                 continue
 
-            # Raise HTTPError if the final attempt
-            # still failed.
+            # =================================================
+            # FINAL / NON-RETRYABLE ERROR
+            # =================================================
+
             response.raise_for_status()
 
-            data = response.json()
-
-            answer = (
-                data["choices"][0]["message"]
-                .get("content")
-                or ""
-            )
-
-            usage = data.get(
-                "usage",
-                {}
-            )
-
-            return LLMResponse(
-                provider="groq",
-                model=self.model,
-                answer=answer.strip(),
-                latency=round(latency, 3),
-                input_tokens=usage.get(
-                    "prompt_tokens"
-                ),
-                output_tokens=usage.get(
-                    "completion_tokens"
-                ),
-            )
-
         raise RuntimeError(
-            "Groq request failed after all retries."
+            "Groq request failed "
+            "after all retry attempts."
         )

@@ -1,66 +1,184 @@
-
 [
-  {
-    "id": "M001",
-    "category": "mathematics",
-    "difficulty": "easy",
-    "question": "What is 15 + 27?",
-    "expected_answer": "42"
-  },
-  {
-    "id": "M002",
-    "category": "mathematics",
-    "difficulty": "easy",
-    "question": "What is 12 multiplied by 8?",
-    "expected_answer": "96"
-  },
-  {
-    "id": "M003",
-    "category": "mathematics",
-    "difficulty": "medium",
-    "question": "A book costs $20. Its price increases by 10%. What is the new price in dollars?",
-    "expected_answer": "22"
-  },
-  {
-    "id": "L001",
-    "category": "logic",
-    "difficulty": "easy",
-    "question": "Ahmed is older than Sara. Sara is older than Ali. Who is the youngest?",
-    "expected_answer": "Ali"
-  },
-  {
-    "id": "L002",
-    "category": "logic",
-    "difficulty": "easy",
-    "question": "All roses are flowers. Are all roses flowers? Answer Yes or No.",
-    "expected_answer": "Yes"
-  },
-  {
-    "id": "L003",
-    "category": "logic",
-    "difficulty": "medium",
-    "question": "If A is greater than B, and B is greater than C, is A greater than C? Answer Yes or No.",
-    "expected_answer": "Yes"
-  },
-  {
-    "id": "C001",
-    "category": "commonsense",
-    "difficulty": "easy",
-    "question": "Where should you store ice cream to prevent it from melting: freezer or oven?",
-    "expected_answer": "freezer"
-  },
-  {
-    "id": "C002",
-    "category": "commonsense",
-    "difficulty": "easy",
-    "question": "What do people normally use to cut paper: scissors or a pillow?",
-    "expected_answer": "scissors"
-  },
-  {
-    "id": "C003",
-    "category": "commonsense",
-    "difficulty": "easy",
-    "question": "If it starts raining heavily while you are outside, which object helps keep you dry: an umbrella or a notebook?",
-    "expected_answer": "umbrella"
-  }
+    {
+        "id": "M001",
+        "category": "mathematics",
+        "question": "What is 15 + 27?",
+        "expected_answer": "42"
+    },
+    {
+        "id": "M002",
+        "category": "mathematics",
+        "question": "What is 12 multiplied by 8?",
+        "expected_answer": "96"
+    },
+    {
+        "id": "M003",
+        "category": "mathematics",
+        "question": "A product costs $20 and its price increases by 10%. What is the new price in dollars?",
+        "expected_answer": "22"
+    },
+    {
+        "id": "M004",
+        "category": "mathematics",
+        "question": "What is 144 divided by 12?",
+        "expected_answer": "12"
+    },
+    {
+        "id": "M005",
+        "category": "mathematics",
+        "question": "A rectangle has a length of 8 cm and a width of 5 cm. What is its area in square centimeters?",
+        "expected_answer": "40"
+    },
+    {
+        "id": "M006",
+        "category": "mathematics",
+        "question": "If x + 7 = 19, what is x?",
+        "expected_answer": "12"
+    },
+    {
+        "id": "M007",
+        "category": "mathematics",
+        "question": "What is the average of 10, 20, and 30?",
+        "expected_answer": "20"
+    },
+    {
+        "id": "M008",
+        "category": "mathematics",
+        "question": "A train travels 180 kilometers in 3 hours at a constant speed. What is its speed in kilometers per hour?",
+        "expected_answer": "60"
+    },
+    {
+        "id": "M009",
+        "category": "mathematics",
+        "question": "What is 25% of 200?",
+        "expected_answer": "50"
+    },
+    {
+        "id": "M010",
+        "category": "mathematics",
+        "question": "If 3 notebooks cost $18 in total and all notebooks have the same price, how many dollars does one notebook cost?",
+        "expected_answer": "6"
+    },
+
+    {
+        "id": "L001",
+        "category": "logic",
+        "question": "Ahmed is older than Sara. Sara is older than Ali. Who is the youngest: Ahmed, Sara, or Ali?",
+        "expected_answer": "Ali"
+    },
+    {
+        "id": "L002",
+        "category": "logic",
+        "question": "All roses are flowers. A red rose is a rose. Is the red rose a flower? Answer Yes or No.",
+        "expected_answer": "Yes"
+    },
+    {
+        "id": "L003",
+        "category": "logic",
+        "question": "A is greater than B. B is greater than C. Is A greater than C? Answer Yes or No.",
+        "expected_answer": "Yes"
+    },
+    {
+        "id": "L004",
+        "category": "logic",
+        "question": "All cats are mammals. No mammals are plants. Can a cat be a plant according to these statements? Answer Yes or No.",
+        "expected_answer": "No"
+    },
+    {
+        "id": "L005",
+        "category": "logic",
+        "question": "If today is Monday, tomorrow is Tuesday. Today is Monday. Is tomorrow Tuesday? Answer Yes or No.",
+        "expected_answer": "Yes"
+    },
+    {
+        "id": "L006",
+        "category": "logic",
+        "question": "Every engineer in a company has an employee badge. Lina is an engineer in that company. Does Lina have an employee badge? Answer Yes or No.",
+        "expected_answer": "Yes"
+    },
+    {
+        "id": "L007",
+        "category": "logic",
+        "question": "Box A is heavier than Box B. Box B is heavier than Box C. Which box is the lightest: A, B, or C?",
+        "expected_answer": "C"
+    },
+    {
+        "id": "L008",
+        "category": "logic",
+        "question": "No squares are circles. Shape X is a square. Is Shape X a circle? Answer Yes or No.",
+        "expected_answer": "No"
+    },
+    {
+        "id": "L009",
+        "category": "logic",
+        "question": "If the alarm is activated, the red light turns on. The alarm is activated. Is the red light on? Answer Yes or No.",
+        "expected_answer": "Yes"
+    },
+    {
+        "id": "L010",
+        "category": "logic",
+        "question": "Emma finished before Noah, and Noah finished before Liam. Who finished second: Emma, Noah, or Liam?",
+        "expected_answer": "Noah"
+    },
+
+    {
+        "id": "C001",
+        "category": "commonsense",
+        "question": "To keep ice cream frozen, should you put it in a freezer or an oven? Answer with one word.",
+        "expected_answer": "freezer"
+    },
+    {
+        "id": "C002",
+        "category": "commonsense",
+        "question": "Which is more suitable for cutting paper: scissors or a pillow? Answer with one word.",
+        "expected_answer": "scissors"
+    },
+    {
+        "id": "C003",
+        "category": "commonsense",
+        "question": "If it is raining heavily and you need to walk outside, which is more useful: an umbrella or a notebook? Answer with one word.",
+        "expected_answer": "umbrella"
+    },
+    {
+        "id": "C004",
+        "category": "commonsense",
+        "question": "If a room is dark and you want to see, which is more useful: a lamp or a blanket? Answer with one word.",
+        "expected_answer": "lamp"
+    },
+    {
+        "id": "C005",
+        "category": "commonsense",
+        "question": "Which is normally used for drinking water: a cup or a shoe? Answer with one word.",
+        "expected_answer": "cup"
+    },
+    {
+        "id": "C006",
+        "category": "commonsense",
+        "question": "If your hands are dirty, which is more appropriate for cleaning them: soap or a pencil? Answer with one word.",
+        "expected_answer": "soap"
+    },
+    {
+        "id": "C007",
+        "category": "commonsense",
+        "question": "Which is more appropriate to wear on your feet when walking outside: shoes or gloves? Answer with one word.",
+        "expected_answer": "shoes"
+    },
+    {
+        "id": "C008",
+        "category": "commonsense",
+        "question": "If you want to know the current time, which is more useful: a clock or a plate? Answer with one word.",
+        "expected_answer": "clock"
+    },
+    {
+        "id": "C009",
+        "category": "commonsense",
+        "question": "If a piece of paper is on fire, which is generally more useful for putting out the fire: water or gasoline? Answer with one word.",
+        "expected_answer": "water"
+    },
+    {
+        "id": "C010",
+        "category": "commonsense",
+        "question": "If you are very thirsty, which is more appropriate to drink: water or sand? Answer with one word.",
+        "expected_answer": "water"
+    }
 ]

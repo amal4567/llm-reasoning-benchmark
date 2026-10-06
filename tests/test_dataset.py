@@ -1,61 +1,146 @@
-
 import json
+from collections import Counter
+from pathlib import Path
 
-from llm_benchmark.config import BASE_DIR
 
+BASE_DIR = Path(
+    __file__
+).resolve().parents[1]
 
-DATASET_FILE = (
-    BASE_DIR / "datasets/raw/pilot_questions.json"
+DATASET_PATH = (
+    BASE_DIR
+    / "datasets"
+    / "raw"
+    / "pilot_questions.json"
 )
 
 
 def load_dataset():
-    with open(DATASET_FILE, encoding="utf-8") as file:
+    with open(
+        DATASET_PATH,
+        encoding="utf-8",
+    ) as file:
         return json.load(file)
 
 
-def test_dataset_not_empty():
-    questions = load_dataset()
+def test_dataset_is_not_empty():
+    dataset = load_dataset()
 
-    assert len(questions) > 0
-
-
-def test_unique_ids():
-    questions = load_dataset()
-
-    ids = [q["id"] for q in questions]
-
-    assert len(ids) == len(set(ids))
+    assert len(dataset) > 0
 
 
-def test_required_fields():
-    questions = load_dataset()
+def test_dataset_has_exactly_30_questions():
+    dataset = load_dataset()
 
-    required = {
+    assert len(dataset) == 30
+
+
+def test_question_ids_are_unique():
+    dataset = load_dataset()
+
+    question_ids = [
+        question["id"]
+        for question in dataset
+    ]
+
+    assert len(question_ids) == len(
+        set(question_ids)
+    )
+
+
+def test_required_fields_exist():
+    dataset = load_dataset()
+
+    required_fields = {
         "id",
         "category",
-        "difficulty",
         "question",
-        "expected_answer"
+        "expected_answer",
     }
 
-    for question in questions:
-        assert required.issubset(question.keys())
-        assert all(
-            isinstance(question[field], str)
-            and question[field].strip()
-            for field in required
+    for question in dataset:
+        assert required_fields.issubset(
+            question.keys()
         )
 
 
-def test_categories():
-    questions = load_dataset()
+def test_required_fields_are_not_empty():
+    dataset = load_dataset()
 
-    allowed_categories = {
+    for question in dataset:
+        assert question["id"].strip()
+        assert question["category"].strip()
+        assert question["question"].strip()
+
+        assert str(
+            question["expected_answer"]
+        ).strip()
+
+
+def test_categories_are_valid():
+    dataset = load_dataset()
+
+    valid_categories = {
         "mathematics",
         "logic",
-        "commonsense"
+        "commonsense",
     }
 
-    for question in questions:
-        assert question["category"] in allowed_categories
+    for question in dataset:
+        assert (
+            question["category"]
+            in valid_categories
+        )
+
+
+def test_categories_are_balanced():
+    dataset = load_dataset()
+
+    category_counts = Counter(
+        question["category"]
+        for question in dataset
+    )
+
+    assert category_counts == {
+        "mathematics": 10,
+        "logic": 10,
+        "commonsense": 10,
+    }
+
+
+def test_id_prefix_matches_category():
+    dataset = load_dataset()
+
+    expected_prefixes = {
+        "mathematics": "M",
+        "logic": "L",
+        "commonsense": "C",
+    }
+
+    for question in dataset:
+        expected_prefix = (
+            expected_prefixes[
+                question["category"]
+            ]
+        )
+
+        assert question[
+            "id"
+        ].startswith(
+            expected_prefix
+        )
+
+
+def test_question_texts_are_unique():
+    dataset = load_dataset()
+
+    question_texts = [
+        question["question"].strip().lower()
+        for question in dataset
+    ]
+
+    assert len(
+        question_texts
+    ) == len(
+        set(question_texts)
+    )
