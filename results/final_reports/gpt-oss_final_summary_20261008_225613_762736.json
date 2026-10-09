@@ -1,0 +1,65 @@
+{
+    "provider": "gpt-oss",
+    "model": "openai/gpt-oss-120b",
+    "timestamp": "2026-10-08T22:56:11.648788+00:00",
+    "benchmark_config": {
+        "dataset": "final",
+        "limit": 150,
+        "delay_seconds": 1.0,
+        "concurrency": 1
+    },
+    "completed": true,
+    "unfinished_question_ids": [],
+    "total_questions": 150,
+    "successful_requests": 150,
+    "failed_requests": 0,
+    "correct_answers": 150,
+    "incorrect_answers": 0,
+    "accuracy": 100.0,
+    "api_success_rate": 100.0,
+    "overall_completion_accuracy": 100.0,
+    "average_latency": 2.078,
+    "average_input_tokens": 149.19,
+    "average_output_tokens": 89.87,
+    "by_category": {
+        "mathematics": {
+            "total_questions": 50,
+            "successful_requests": 50,
+            "failed_requests": 0,
+            "correct_answers": 50,
+            "incorrect_answers": 0,
+            "accuracy": 100.0,
+            "api_success_rate": 100.0,
+            "overall_completion_accuracy": 100.0,
+            "average_latency": 2.432,
+            "average_input_tokens": 140.96,
+            "average_output_tokens": 72.98
+        },
+        "logic": {
+            "total_questions": 50,
+            "successful_requests": 50,
+            "failed_requests": 0,
+            "correct_answers": 50,
+            "incorrect_answers": 0,
+            "accuracy": 100.0,
+            "api_success_rate": 100.0,
+            "overall_completion_accuracy": 100.0,
+            "average_latency": 1.574,
+            "average_input_tokens": 151.52,
+            "average_output_tokens": 127.78
+        },
+        "commonsense": {
+            "total_questions": 50,
+            "successful_requests": 50,
+            "failed_requests": 0,
+            "correct_answers": 50,
+            "incorrect_answers": 0,
+            "accuracy": 100.0,
+            "api_success_rate": 100.0,
+            "overall_completion_accuracy": 100.0,
+            "average_latency": 2.23,
+            "average_input_tokens": 155.1,
+            "average_output_tokens": 68.86
+        }
+    }
+}

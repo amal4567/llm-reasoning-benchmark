@@ -1,0 +1,66 @@
+{
+    "provider": "gpt-oss-20b",
+    "model": "openai/gpt-oss-20b",
+    "timestamp": "2026-10-09T16:56:58.100674+00:00",
+    "benchmark_config": {
+        "dataset": "final",
+        "limit": 150,
+        "delay_seconds": 2.0,
+        "concurrency": 1
+    },
+    "completed": true,
+    "unfinished_question_ids": [],
+    "stopped_due_to_rate_limit": false,
+    "total_questions": 150,
+    "successful_requests": 150,
+    "failed_requests": 0,
+    "correct_answers": 147,
+    "incorrect_answers": 3,
+    "accuracy": 98.0,
+    "api_success_rate": 100.0,
+    "overall_completion_accuracy": 98.0,
+    "average_latency": 1.643,
+    "average_input_tokens": 149.19,
+    "average_output_tokens": 112.84,
+    "by_category": {
+        "mathematics": {
+            "total_questions": 50,
+            "successful_requests": 50,
+            "failed_requests": 0,
+            "correct_answers": 47,
+            "incorrect_answers": 3,
+            "accuracy": 94.0,
+            "api_success_rate": 100.0,
+            "overall_completion_accuracy": 94.0,
+            "average_latency": 2.231,
+            "average_input_tokens": 140.96,
+            "average_output_tokens": 95.9
+        },
+        "logic": {
+            "total_questions": 50,
+            "successful_requests": 50,
+            "failed_requests": 0,
+            "correct_answers": 50,
+            "incorrect_answers": 0,
+            "accuracy": 100.0,
+            "api_success_rate": 100.0,
+            "overall_completion_accuracy": 100.0,
+            "average_latency": 1.494,
+            "average_input_tokens": 151.52,
+            "average_output_tokens": 151.02
+        },
+        "commonsense": {
+            "total_questions": 50,
+            "successful_requests": 50,
+            "failed_requests": 0,
+            "correct_answers": 50,
+            "incorrect_answers": 0,
+            "accuracy": 100.0,
+            "api_success_rate": 100.0,
+            "overall_completion_accuracy": 100.0,
+            "average_latency": 1.204,
+            "average_input_tokens": 155.1,
+            "average_output_tokens": 91.6
+        }
+    }
+}

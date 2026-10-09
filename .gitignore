@@ -227,3 +227,5 @@ results/*
 # OS and IDE
 .DS_Store
 .vscode/
+# Personal notes
+note

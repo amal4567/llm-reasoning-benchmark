@@ -1,0 +1,7 @@
+﻿model,question_id,correction_type,original_correct,verified_correct
+Qwen 27B,M034,long_explanation,False,True
+Qwen 27B,M039,long_explanation,False,True
+Qwen 27B,M042,long_explanation,False,True
+GPT-OSS 20B,M013,unit_suffix,False,True
+GPT-OSS 20B,M018,unit_suffix,False,True
+GPT-OSS 20B,M024,unit_suffix,False,True

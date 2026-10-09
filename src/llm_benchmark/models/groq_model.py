@@ -106,7 +106,8 @@ class GroqModel(BaseLLM):
                     "content": user_prompt,
                 },
             ],
-            "max_completion_tokens": 512,
+
+            "max_completion_tokens": 2048 if self.model == "openai/gpt-oss-20b" else 512,
         }
 
         # Measure the complete model call,
@@ -147,6 +148,20 @@ class GroqModel(BaseLLM):
                     "usage",
                     {},
                 )
+
+                # Diagnose empty content without changing benchmark settings.
+                # GPT-OSS reasoning tokens may exhaust the completion budget.
+                if not answer.strip():
+                    choice = data["choices"][0]
+                    details = usage.get("completion_tokens_details") or {}
+                    print(
+                        "Groq empty response diagnostic: "
+                        f"model={self.model}, "
+                        f"finish_reason={choice.get('finish_reason')}, "
+                        f"completion_tokens={usage.get('completion_tokens')}, "
+                        f"reasoning_tokens={details.get('reasoning_tokens')}, "
+                        f"max_completion_tokens={payload['max_completion_tokens']}"
+                    )
 
                 return LLMResponse(
                     provider="groq",

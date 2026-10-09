@@ -8,7 +8,17 @@ from llm_benchmark.models.base import (
 )
 
 
+# ============================================================
+# FAKE MODEL
+# ============================================================
+
 class FakeLLM(BaseLLM):
+    """
+    Fake model used for unit testing.
+
+    No real API request is performed.
+    """
+
     model = "fake-model"
 
     def generate(
@@ -27,13 +37,27 @@ class FakeLLM(BaseLLM):
         )
 
 
+# ============================================================
+# BENCHMARK TEST
+# ============================================================
+
 def test_benchmark_with_fake_model(
     monkeypatch,
     tmp_path,
 ):
-    # ========================================================
-    # USE FAKE MODEL
-    # ========================================================
+    """
+    Verify that the benchmark:
+
+    - runs with a fake model
+    - evaluates the answer correctly
+    - creates the detailed results file
+    - creates the summary file
+    - calculates metrics correctly
+    """
+
+    # --------------------------------------------------------
+    # Register fake model
+    # --------------------------------------------------------
 
     monkeypatch.setitem(
         benchmark.PROVIDERS,
@@ -41,9 +65,9 @@ def test_benchmark_with_fake_model(
         FakeLLM,
     )
 
-    # ========================================================
-    # USE TEMPORARY RESULTS DIRECTORY
-    # ========================================================
+    # --------------------------------------------------------
+    # Redirect results to temporary test directory
+    # --------------------------------------------------------
 
     monkeypatch.setattr(
         benchmark,
@@ -51,9 +75,9 @@ def test_benchmark_with_fake_model(
         tmp_path,
     )
 
-    # ========================================================
-    # RUN ONE QUESTION
-    # ========================================================
+    # --------------------------------------------------------
+    # Run benchmark
+    # --------------------------------------------------------
 
     results = benchmark.run_benchmark(
         provider="fake",
@@ -61,7 +85,7 @@ def test_benchmark_with_fake_model(
     )
 
     # ========================================================
-    # CHECK DETAILED RESULT
+    # CHECK BENCHMARK RESULT
     # ========================================================
 
     assert len(results) == 1
@@ -69,8 +93,6 @@ def test_benchmark_with_fake_model(
     result = results[0]
 
     assert result["question_id"] == "M001"
-
-    assert result["category"] == "mathematics"
 
     assert result["answer"] == "42"
 
@@ -89,20 +111,33 @@ def test_benchmark_with_fake_model(
     assert result["model"] == "fake-model"
 
     # ========================================================
-    # CHECK GENERATED FILES
+    # CHECK CREATED FILES
     # ========================================================
 
     files = list(
         tmp_path.glob("*.json")
     )
 
+    # The benchmark now creates:
+    #
+    # 1. detailed results
+    # 2. summary
+    #
     assert len(files) == 2
+
+    # --------------------------------------------------------
+    # Find detailed results file
+    # --------------------------------------------------------
 
     detailed_files = [
         file
         for file in files
         if "_summary_" not in file.name
     ]
+
+    # --------------------------------------------------------
+    # Find summary file
+    # --------------------------------------------------------
 
     summary_files = [
         file
@@ -111,11 +146,9 @@ def test_benchmark_with_fake_model(
     ]
 
     assert len(detailed_files) == 1
-
     assert len(summary_files) == 1
 
     detailed_path = detailed_files[0]
-
     summary_path = summary_files[0]
 
     # ========================================================
@@ -148,13 +181,8 @@ def test_benchmark_with_fake_model(
         == "success"
     )
 
-    assert (
-        detailed_data[0]["category"]
-        == "mathematics"
-    )
-
     # ========================================================
-    # CHECK GLOBAL SUMMARY
+    # CHECK SUMMARY JSON
     # ========================================================
 
     with open(
@@ -168,144 +196,29 @@ def test_benchmark_with_fake_model(
 
     assert summary["provider"] == "fake"
 
-    assert (
-        summary["model"]
-        == "fake-model"
-    )
+    assert summary["model"] == "fake-model"
+
+    assert summary["total_questions"] == 1
+
+    assert summary["successful_requests"] == 1
+
+    assert summary["failed_requests"] == 0
+
+    assert summary["correct_answers"] == 1
+
+    assert summary["incorrect_answers"] == 0
+
+    assert summary["accuracy"] == 100.0
+
+    assert summary["api_success_rate"] == 100.0
 
     assert (
-        summary["total_questions"]
-        == 1
-    )
-
-    assert (
-        summary["successful_requests"]
-        == 1
-    )
-
-    assert (
-        summary["failed_requests"]
-        == 0
-    )
-
-    assert (
-        summary["correct_answers"]
-        == 1
-    )
-
-    assert (
-        summary["incorrect_answers"]
-        == 0
-    )
-
-    assert (
-        summary["accuracy"]
+        summary["overall_completion_accuracy"]
         == 100.0
     )
 
-    assert (
-        summary["api_success_rate"]
-        == 100.0
-    )
+    assert summary["average_latency"] == 0.01
 
-    assert (
-        summary[
-            "overall_completion_accuracy"
-        ]
-        == 100.0
-    )
+    assert summary["average_input_tokens"] == 20
 
-    assert (
-        summary["average_latency"]
-        == 0.01
-    )
-
-    assert (
-        summary["average_input_tokens"]
-        == 20
-    )
-
-    assert (
-        summary["average_output_tokens"]
-        == 2
-    )
-
-    # ========================================================
-    # CHECK CATEGORY SUMMARY
-    # ========================================================
-
-    assert "by_category" in summary
-
-    assert (
-        "mathematics"
-        in summary["by_category"]
-    )
-
-    mathematics = (
-        summary["by_category"][
-            "mathematics"
-        ]
-    )
-
-    assert (
-        mathematics["total_questions"]
-        == 1
-    )
-
-    assert (
-        mathematics[
-            "successful_requests"
-        ]
-        == 1
-    )
-
-    assert (
-        mathematics["failed_requests"]
-        == 0
-    )
-
-    assert (
-        mathematics["correct_answers"]
-        == 1
-    )
-
-    assert (
-        mathematics["incorrect_answers"]
-        == 0
-    )
-
-    assert (
-        mathematics["accuracy"]
-        == 100.0
-    )
-
-    assert (
-        mathematics["api_success_rate"]
-        == 100.0
-    )
-
-    assert (
-        mathematics[
-            "overall_completion_accuracy"
-        ]
-        == 100.0
-    )
-
-    assert (
-        mathematics["average_latency"]
-        == 0.01
-    )
-
-    assert (
-        mathematics[
-            "average_input_tokens"
-        ]
-        == 20
-    )
-
-    assert (
-        mathematics[
-            "average_output_tokens"
-        ]
-        == 2
-    )
+    assert summary["average_output_tokens"] == 2

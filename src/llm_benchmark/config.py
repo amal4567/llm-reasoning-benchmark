@@ -41,3 +41,5 @@ GEMINI_MODEL = "gemini-3.8-flash"
 QWEN_MODEL = "qwen/qwen3.8-27b"
 
 GPT_OSS_MODEL = "openai/gpt-oss-120b"
+
+GPT_OSS_20B_MODEL = "openai/gpt-oss-20b"

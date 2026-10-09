@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "M001",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "question": "What is 37 + 48?",
+    "expected_answer": "85"
+  },
+  {
+    "id": "M002",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "question": "What is 93 - 57?",
+    "expected_answer": "36"
+  },
+  {
+    "id": "M003",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "question": "What is 14 multiplied by 6?",
+    "expected_answer": "84"
+  },
+  {
+    "id": "M004",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "question": "What is 169 divided by 13?",
+    "expected_answer": "13"
+  },
+  {
+    "id": "M005",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "question": "What is 15% of 80?",
+    "expected_answer": "12"
+  },
+  {
+    "id": "M006",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "question": "What is the square of 17?",
+    "expected_answer": "289"
+  },
+  {
+    "id": "M007",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "question": "What is the cube of 4?",
+    "expected_answer": "64"
+  },
+  {
+    "id": "M008",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "question": "What is the perimeter of a square with side length 9?",
+    "expected_answer": "36"
+  },
+  {
+    "id": "M009",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "question": "What is the next number in the sequence 3, 6, 9, 12?",
+    "expected_answer": "15"
+  },
+  {
+    "id": "M010",
+    "category": "mathematics",
+    "difficulty": "easy",
+    "question": "What is the median of 4, 9, and 15?",
+    "expected_answer": "9"
+  },
+  {
+    "id": "M011",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "A $120 jacket is discounted by 25%, then a $6 shipping fee is added. What is the total cost in dollars?",
+    "expected_answer": "96"
+  },
+  {
+    "id": "M012",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "Solve for x: 3x + 11 = 50.",
+    "expected_answer": "13"
+  },
+  {
+    "id": "M013",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "A car drives 150 km in 2 hours and 90 km in 1 hour. What is its average speed in km/h over the whole trip?",
+    "expected_answer": "80"
+  },
+  {
+    "id": "M014",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "The ratio of red to blue balls is 3:5. If there are 64 balls, how many are red?",
+    "expected_answer": "24"
+  },
+  {
+    "id": "M015",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "A rectangle has area 96 square units and width 8 units. What is its perimeter?",
+    "expected_answer": "40"
+  },
+  {
+    "id": "M016",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "The sum of four consecutive integers is 86. What is the largest integer?",
+    "expected_answer": "23"
+  },
+  {
+    "id": "M017",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "What is the least common multiple of 18 and 24?",
+    "expected_answer": "72"
+  },
+  {
+    "id": "M018",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "A tank is 3/5 full and contains 42 liters. What is its full capacity in liters?",
+    "expected_answer": "70"
+  },
+  {
+    "id": "M019",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "A price increases by 20% and then decreases by 20%. If the original price is 200, what is the final price?",
+    "expected_answer": "192"
+  },
+  {
+    "id": "M020",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "Solve for x: 5(x - 3) = 2x + 12.",
+    "expected_answer": "9"
+  },
+  {
+    "id": "M021",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "A bag contains 5 red and 7 green balls. What is the probability of drawing a red ball? Answer as a simplified fraction.",
+    "expected_answer": "5/12"
+  },
+  {
+    "id": "M022",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "What is the sum of the first 15 positive integers?",
+    "expected_answer": "120"
+  },
+  {
+    "id": "M023",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "Two numbers sum to 45 and differ by 9. What is the larger number?",
+    "expected_answer": "27"
+  },
+  {
+    "id": "M024",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "A worker finishes 3/8 of a job in 6 hours at a constant rate. How many hours are needed for the entire job?",
+    "expected_answer": "16"
+  },
+  {
+    "id": "M025",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "What is 2 to the power of 8 minus 3 to the power of 4?",
+    "expected_answer": "175"
+  },
+  {
+    "id": "M026",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "A right triangle has legs of length 9 and 12. What is the hypotenuse length?",
+    "expected_answer": "15"
+  },
+  {
+    "id": "M027",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "A class has 12 girls and 18 boys. What percentage of the class are girls? Answer with an integer.",
+    "expected_answer": "40"
+  },
+  {
+    "id": "M028",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "A sequence starts at 5 and adds 7 each time. What is its 12th term?",
+    "expected_answer": "82"
+  },
+  {
+    "id": "M029",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "What is the greatest common divisor of 84 and 126?",
+    "expected_answer": "42"
+  },
+  {
+    "id": "M030",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "question": "An item costs $50 before tax. A 12% tax is applied, followed by a $4 coupon. What is the final price in dollars?",
+    "expected_answer": "52"
+  },
+  {
+    "id": "M031",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "Five consecutive odd positive integers sum to 185. What is the largest?",
+    "expected_answer": "41"
+  },
+  {
+    "id": "M032",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A train 180 meters long passes a stationary pole in 12 seconds. How many seconds does it take to pass a 270-meter platform at the same speed?",
+    "expected_answer": "30"
+  },
+  {
+    "id": "M033",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A and B can complete a task alone in 12 and 18 hours respectively. How many hours will they take together? Answer as a simplified fraction.",
+    "expected_answer": "36/5"
+  },
+  {
+    "id": "M034",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A two-digit number has digits summing to 11. Reversing its digits makes it 27 larger. What is the original number?",
+    "expected_answer": "47"
+  },
+  {
+    "id": "M035",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "How many three-digit numbers have distinct digits chosen from 1, 2, 3, 4, 5?",
+    "expected_answer": "60"
+  },
+  {
+    "id": "M036",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A box contains 4 red, 3 blue, and 2 yellow balls. Two balls are drawn without replacement. What is the probability both are red? Answer as a simplified fraction.",
+    "expected_answer": "1/6"
+  },
+  {
+    "id": "M037",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "Find the smallest positive integer divisible by 12, 15, and 28.",
+    "expected_answer": "420"
+  },
+  {
+    "id": "M038",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A positive integer x satisfies x(x + 3) = 180. What is x? Answer with an integer.",
+    "expected_answer": "12"
+  },
+  {
+    "id": "M039",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A rectangle has perimeter 54 and its length is 3 more than twice its width. What is its area?",
+    "expected_answer": "152"
+  },
+  {
+    "id": "M040",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "How many distinct arrangements are there of the letters in LEVEL?",
+    "expected_answer": "30"
+  },
+  {
+    "id": "M041",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A number leaves remainder 2 when divided by 5 and remainder 3 when divided by 7. What is the smallest positive such number?",
+    "expected_answer": "17"
+  },
+  {
+    "id": "M042",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "The average of six numbers is 18. Removing one number makes the average of the remaining five equal to 16. What number was removed?",
+    "expected_answer": "28"
+  },
+  {
+    "id": "M043",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A population grows by 10% in each of two consecutive years. Starting at 2000, what is the final population?",
+    "expected_answer": "2420"
+  },
+  {
+    "id": "M044",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "How many diagonals does a regular 12-sided polygon have?",
+    "expected_answer": "54"
+  },
+  {
+    "id": "M045",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A fair coin is tossed four times. What is the probability of exactly three heads? Answer as a simplified fraction.",
+    "expected_answer": "1/4"
+  },
+  {
+    "id": "M046",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A cyclist travels 30 km uphill at 10 km/h and returns 30 km downhill at 30 km/h. What is the average speed over the entire trip in km/h?",
+    "expected_answer": "15"
+  },
+  {
+    "id": "M047",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "The sum of squares of two consecutive positive integers is 365. What is the larger integer?",
+    "expected_answer": "14"
+  },
+  {
+    "id": "M048",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A password consists of 3 distinct digits from 0 to 9, with the first digit nonzero. How many passwords are possible?",
+    "expected_answer": "648"
+  },
+  {
+    "id": "M049",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A rectangular garden has length 5 meters greater than width and area 150 square meters. What is its perimeter in meters?",
+    "expected_answer": "50"
+  },
+  {
+    "id": "M050",
+    "category": "mathematics",
+    "difficulty": "hard",
+    "question": "A jar has 6 white and 4 black beads. Three are drawn without replacement. What is the probability all three are white? Answer as a simplified fraction.",
+    "expected_answer": "1/6"
+  },
+  {
+    "id": "L001",
+    "category": "logic",
+    "difficulty": "easy",
+    "question": "All sparrows are birds. Pip is a sparrow. Is Pip a bird? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L002",
+    "category": "logic",
+    "difficulty": "easy",
+    "question": "Nora is taller than Eva, and Eva is taller than Mia. Who is shortest? Answer with one name.",
+    "expected_answer": "Mia"
+  },
+  {
+    "id": "L003",
+    "category": "logic",
+    "difficulty": "easy",
+    "question": "No triangles are squares. Shape T is a triangle. Is T a square? Answer Yes or No.",
+    "expected_answer": "No"
+  },
+  {
+    "id": "L004",
+    "category": "logic",
+    "difficulty": "easy",
+    "question": "If a switch is on, a lamp lights. The switch is on. Is the lamp lit? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L005",
+    "category": "logic",
+    "difficulty": "easy",
+    "question": "Ben arrived before Ana, and Ana arrived before Carl. Who arrived second? Answer with one name.",
+    "expected_answer": "Ana"
+  },
+  {
+    "id": "L006",
+    "category": "logic",
+    "difficulty": "easy",
+    "question": "All dolphins are mammals. D is a dolphin. Is D a mammal? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L007",
+    "category": "logic",
+    "difficulty": "easy",
+    "question": "Box X weighs less than box Y. Which box is heavier? Answer X or Y.",
+    "expected_answer": "Y"
+  },
+  {
+    "id": "L008",
+    "category": "logic",
+    "difficulty": "easy",
+    "question": "If today is Friday, tomorrow is Saturday. Today is Friday. Is tomorrow Saturday? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L009",
+    "category": "logic",
+    "difficulty": "easy",
+    "question": "No reptiles are birds. An iguana is a reptile. Is an iguana a bird? Answer Yes or No.",
+    "expected_answer": "No"
+  },
+  {
+    "id": "L010",
+    "category": "logic",
+    "difficulty": "easy",
+    "question": "Rita scored more than Tom but less than Uma. Who scored highest? Answer with one name.",
+    "expected_answer": "Uma"
+  },
+  {
+    "id": "L011",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "All artists are creative. Some teachers are artists. Must some teachers be creative? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L012",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "If P then Q. If Q then R. P is true. Is R true? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L013",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "A is older than B. C is younger than B. D is older than A. Who is youngest? Answer A, B, C, or D.",
+    "expected_answer": "C"
+  },
+  {
+    "id": "L014",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "Exactly one of two doors is open. Door A is closed. Is door B open? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L015",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "If it rains, the ground is wet. The ground is not wet. Can it be raining under these rules? Answer Yes or No.",
+    "expected_answer": "No"
+  },
+  {
+    "id": "L016",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "Every member of club X speaks French. No French speakers belong to club Y. Can someone belong to both X and Y? Answer Yes or No.",
+    "expected_answer": "No"
+  },
+  {
+    "id": "L017",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "Three runners finished in this order: Zoe before Yan, Yan before Wes. Who finished last? Answer with one name.",
+    "expected_answer": "Wes"
+  },
+  {
+    "id": "L018",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "Either the key is in drawer A or drawer B, but not both. It is not in A. Where is it? Answer A or B.",
+    "expected_answer": "B"
+  },
+  {
+    "id": "L019",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "If a card is red, it has a star. Card K has no star. Can K be red? Answer Yes or No.",
+    "expected_answer": "No"
+  },
+  {
+    "id": "L020",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "All planets in set P are round. Object O is in P. Is O round? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L021",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "Exactly two of A, B, and C are true. A is false and B is true. Is C true? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L022",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "A meeting starts after lunch but before dinner. Dinner is after 18:00 and lunch ends at 13:00. Must the meeting start before dinner? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L023",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "If the code is valid, access is granted. Access was denied. Was the code valid under this rule? Answer Yes or No.",
+    "expected_answer": "No"
+  },
+  {
+    "id": "L024",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "No blue cubes are heavy. Cube Z is blue. Is cube Z heavy? Answer Yes or No.",
+    "expected_answer": "No"
+  },
+  {
+    "id": "L025",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "Exactly one of Leo and Max broke the vase. Leo did not break it. Who broke it? Answer with one name.",
+    "expected_answer": "Max"
+  },
+  {
+    "id": "L026",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "All engineers in team T use Python. Iris is in team T and is an engineer. Does Iris use Python? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L027",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "A number is either even or odd. Number N is not even. Is N odd? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L028",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "If A happens, B happens. If B happens, C does not happen. A happens. Does C happen? Answer Yes or No.",
+    "expected_answer": "No"
+  },
+  {
+    "id": "L029",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "All red files are encrypted. File F is red. Is file F encrypted? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L030",
+    "category": "logic",
+    "difficulty": "medium",
+    "question": "Only employees can enter room R. Omar entered room R. Must Omar be an employee? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L031",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Exactly one of A, B, C is telling the truth. A says \"B is lying.\" B says \"C is lying.\" C says \"A and B are lying.\" Who tells the truth? Answer A, B, or C.",
+    "expected_answer": "B"
+  },
+  {
+    "id": "L032",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Three boxes are labeled Apples, Oranges, and Mixed, and every label is wrong. You draw one apple from the box labeled Mixed. What is actually in that box? Answer Apples, Oranges, or Mixed.",
+    "expected_answer": "Apples"
+  },
+  {
+    "id": "L033",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Five people A, B, C, D, E stand in a row. B is immediately right of D; A is immediately right of B; E is immediately left of D; C is right of A. Who stands third from the left? Answer A, B, C, D, or E.",
+    "expected_answer": "B"
+  },
+  {
+    "id": "L034",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "If P implies Q, Q implies R, and R is false, can P be true? Answer Yes or No.",
+    "expected_answer": "No"
+  },
+  {
+    "id": "L035",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Exactly two of the statements P, Q, R are true. P and Q have the same truth value. R is false. Is P true? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L036",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "A says \"B is truthful.\" B says \"A is lying.\" Each person is either always truthful or always lying. Is this assignment possible? Answer Yes or No.",
+    "expected_answer": "No"
+  },
+  {
+    "id": "L037",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Five tasks A, B, C, D, E must each occur once. A is before C; C is immediately before E; B is after E; D is before A. Which task occurs third? Answer A, B, C, D, or E.",
+    "expected_answer": "C"
+  },
+  {
+    "id": "L038",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Exactly one of A, B, C, D is true. A implies B; B is false; C implies A; D is true or C is true. Which is true? Answer A, B, C, or D.",
+    "expected_answer": "D"
+  },
+  {
+    "id": "L039",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "All members of group A belong to B. No members of B belong to C. Some members of D belong to A. Must some members of D not belong to C? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L040",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "If P is true then Q is false. If Q is false then R is true. P is true. Is R true? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L041",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Five runners A, B, C, D, E finish without ties. D is immediately before B; B is before C; A is immediately after C; E is before D. Who finishes fourth? Answer A, B, C, D, or E.",
+    "expected_answer": "C"
+  },
+  {
+    "id": "L042",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "A safe opens only if both keys K and L are used. The safe opened. Was key K used? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L043",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Exactly one of four lamps A, B, C, D is on. If A is on, B is on. If C is on, A is on. B is off and D is on or C is on. Which lamp is on? Answer A, B, C, or D.",
+    "expected_answer": "D"
+  },
+  {
+    "id": "L044",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "A truth-teller always tells the truth and a liar always lies. Person X says \"I am a liar.\" Can X be either type consistently? Answer Yes or No.",
+    "expected_answer": "No"
+  },
+  {
+    "id": "L045",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Exactly two of A, B, C are selected. If A is selected, B is not selected. A is selected. Is C selected? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L046",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "If P then Q. If not Q then R. P is true and R is false. Is Q true? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L047",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Every blue token is round; no round token is metallic; token T is blue. Can T be metallic? Answer Yes or No.",
+    "expected_answer": "No"
+  },
+  {
+    "id": "L048",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Five books A, B, C, D, E are arranged left to right. D is immediately before B; A is immediately after C; E is to the left of D; B is to the left of C. Which book is in the middle? Answer A, B, C, D, or E.",
+    "expected_answer": "B"
+  },
+  {
+    "id": "L049",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Exactly one of P and Q is true. P implies R. Q implies not R. R is true. Is P true? Answer Yes or No.",
+    "expected_answer": "Yes"
+  },
+  {
+    "id": "L050",
+    "category": "logic",
+    "difficulty": "hard",
+    "question": "Four friends Ada, Bea, Cy, and Dee each own a different pet: cat, dog, fish, bird. Cy owns the bird; Bea owns neither dog nor fish; Dee owns the fish. What pet does Ada own? Answer cat, dog, fish, or bird.",
+    "expected_answer": "dog"
+  },
+  {
+    "id": "C001",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "To dry wet hands, which is more useful: a towel or a stone? Answer with one word.",
+    "expected_answer": "towel"
+  },
+  {
+    "id": "C002",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "To unlock a typical locked door, which is more useful: a key or a spoon? Answer with one word.",
+    "expected_answer": "key"
+  },
+  {
+    "id": "C003",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "Which is generally used to write on a whiteboard: marker or fork? Answer with one word.",
+    "expected_answer": "marker"
+  },
+  {
+    "id": "C004",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "To keep food cold during storage, which is more suitable: refrigerator or radiator? Answer with one word.",
+    "expected_answer": "refrigerator"
+  },
+  {
+    "id": "C005",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "Which protects your eyes from bright sunlight: sunglasses or socks? Answer with one word.",
+    "expected_answer": "sunglasses"
+  },
+  {
+    "id": "C006",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "To sweep dust from a floor, which is more suitable: broom or pillow? Answer with one word.",
+    "expected_answer": "broom"
+  },
+  {
+    "id": "C007",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "Which is more suitable for carrying groceries: bag or toothbrush? Answer with one word.",
+    "expected_answer": "bag"
+  },
+  {
+    "id": "C008",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "Which tool is more suitable for measuring length: ruler or kettle? Answer with one word.",
+    "expected_answer": "ruler"
+  },
+  {
+    "id": "C009",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "Which is typically used to brush teeth: toothbrush or comb? Answer with one word.",
+    "expected_answer": "toothbrush"
+  },
+  {
+    "id": "C010",
+    "category": "commonsense",
+    "difficulty": "easy",
+    "question": "Which is more suitable for boiling water: kettle or notebook? Answer with one word.",
+    "expected_answer": "kettle"
+  },
+  {
+    "id": "C011",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A glass breaks on the floor just as the lights go out. You have a flashlight and a broom. Before walking across the room barefoot, what should you use first to locate the shards? Answer flashlight or broom.",
+    "expected_answer": "flashlight"
+  },
+  {
+    "id": "C012",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A sandwich must stay cool during a hot trip. You have an insulated cooler but no ice, and a freezer that can freeze an ice pack before departure. What should you prepare first? Answer icepack or tray.",
+    "expected_answer": "icepack"
+  },
+  {
+    "id": "C013",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A pan is hot, and an oven mitt is wet. A dry mitt is available. Which should you use to lift the pan while reducing the risk of steam burns? Answer dry or wet.",
+    "expected_answer": "dry"
+  },
+  {
+    "id": "C014",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A plant has dry soil but sits in a pot without drainage holes. To water it while reducing the risk of waterlogging, should you add a small amount gradually or pour in a large bucket at once? Answer gradually or bucket.",
+    "expected_answer": "gradually"
+  },
+  {
+    "id": "C015",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A fragile glass item must be shipped. You have bubble wrap and a box with empty space. After wrapping the item, should you fill the remaining space with cushioning or leave it empty? Answer fill or empty.",
+    "expected_answer": "fill"
+  },
+  {
+    "id": "C016",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A phone has 5% battery and an emergency call may be needed in an hour. A charger is unavailable. Which action better preserves the battery: enable power-saving mode or stream video? Answer saving or streaming.",
+    "expected_answer": "saving"
+  },
+  {
+    "id": "C017",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A sink pipe is leaking under the cabinet. You have a bucket and a shutoff valve. Which action stops new water entering the pipe rather than merely collecting it? Answer valve or bucket.",
+    "expected_answer": "valve"
+  },
+  {
+    "id": "C018",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A label has tiny writing, but the room is dark. You have a magnifying glass and a lamp. Which should you use first so the text becomes visible? Answer lamp or magnifier.",
+    "expected_answer": "lamp"
+  },
+  {
+    "id": "C019",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A candle is burning beside a curtain. You can move the curtain or open a window that will blow the curtain toward the flame. Which action reduces the immediate fire risk? Answer move or window.",
+    "expected_answer": "move"
+  },
+  {
+    "id": "C020",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A bicycle tire is flat because a nail punctured it. You have a pump and a repair kit. Which should you use first for a lasting repair? Answer repair or pump.",
+    "expected_answer": "repair"
+  },
+  {
+    "id": "C021",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A hallway floor is wet after mopping. People are approaching and you have a warning sign and a mop. What should you place first to alert them before continuing work? Answer sign or mop.",
+    "expected_answer": "sign"
+  },
+  {
+    "id": "C022",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "Fresh fish will be stored for several hours. The refrigerator has stopped cooling, but an insulated box with ice is available. Which option better preserves the fish? Answer icebox or fridge.",
+    "expected_answer": "icebox"
+  },
+  {
+    "id": "C023",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A recipe needs 200 mL of milk. A jug has marks in mL and a scale shows only grams. Which gives the requested measurement directly without a density conversion? Answer jug or scale.",
+    "expected_answer": "jug"
+  },
+  {
+    "id": "C024",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A person wants to sleep and music is loud. Headphones are available for the listener playing the music. Which change is more likely to let the other person sleep: headphones or louder speakers? Answer headphones or speakers.",
+    "expected_answer": "headphones"
+  },
+  {
+    "id": "C025",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A cardboard package must stay dry outdoors. You have a waterproof cover, but its seam is open. Which should you do before leaving it in rain: seal the seam or remove the cover? Answer seal or remove.",
+    "expected_answer": "seal"
+  },
+  {
+    "id": "C026",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "Smoke is coming from an appliance in a room. The exit is clear and the appliance is still plugged in. Which should you prioritize: leave for fresh air or search for a replacement fuse? Answer leave or fuse.",
+    "expected_answer": "leave"
+  },
+  {
+    "id": "C027",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A shopping cart is rolling downhill. Its wheel brake is functional, but pushing it downhill would increase its speed. Which action should you take first to stop it? Answer brake or push.",
+    "expected_answer": "brake"
+  },
+  {
+    "id": "C028",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A laptop overheats because a blanket blocks its vents. The laptop is on and running a heavy task. Which should you do first: remove the blanket or increase the task load? Answer remove or increase.",
+    "expected_answer": "remove"
+  },
+  {
+    "id": "C029",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A cyclist rides at night on an unlit road. The bicycle has a working light but the rider wears dark clothing. Which addition makes the rider more visible without using electricity? Answer reflectors or darkcoat.",
+    "expected_answer": "reflectors"
+  },
+  {
+    "id": "C030",
+    "category": "commonsense",
+    "difficulty": "medium",
+    "question": "A raincoat has a hole, and you have waterproof tape. Before going outside in heavy rain, should you patch the hole or turn the coat inside out without repairing it? Answer patch or invert.",
+    "expected_answer": "patch"
+  },
+  {
+    "id": "C031",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A refrigerator lost power overnight and its interior is now warm. Raw meat inside is also warm, and you cannot establish how long it stayed warm. Which is safer: discard the meat or refreeze it without checking? Answer discard or refreeze.",
+    "expected_answer": "discard"
+  },
+  {
+    "id": "C032",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "Two sealed bottles are filled completely with water. One is placed in a freezer and the other stays at room temperature. Which is more likely to deform because the contents expand? Answer freezer or room.",
+    "expected_answer": "freezer"
+  },
+  {
+    "id": "C033",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "Two identical wet shirts are hung for the same duration. Shirt A is in moving dry air in shade; shirt B is in still humid air under a lamp that provides no heat. Which is likely to dry faster? Answer A or B.",
+    "expected_answer": "A"
+  },
+  {
+    "id": "C034",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A metal spoon and a wooden spoon have equal-sized handles and sit in hot soup. After a short time, which handle transfers heat to your hand faster when touched? Answer metal or wood.",
+    "expected_answer": "metal"
+  },
+  {
+    "id": "C035",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A candle burns inside a sealed glass jar with a limited amount of oxygen. After enough time, does the flame go out or keep burning indefinitely? Answer out or forever.",
+    "expected_answer": "out"
+  },
+  {
+    "id": "C036",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A sealed cold glass bottle is placed in humid air. Water droplets appear outside while the bottle remains intact. Did this water come primarily from air or through the glass? Answer air or glass.",
+    "expected_answer": "air"
+  },
+  {
+    "id": "C037",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A heavy box needs to move across a rough floor. A wheeled trolley is available, and both routes are level. Which generally requires less force: trolley or dragging? Answer trolley or dragging.",
+    "expected_answer": "trolley"
+  },
+  {
+    "id": "C038",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A cyclist goes downhill and wants to slow down before a sharp turn. Which action reduces speed directly: apply the brakes or pedal faster? Answer brakes or pedal.",
+    "expected_answer": "brakes"
+  },
+  {
+    "id": "C039",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "Dry rice is stored in an unsealed container in a humid room for a long time. Is it more likely to absorb moisture or remain perfectly dry? Answer absorb or dry.",
+    "expected_answer": "absorb"
+  },
+  {
+    "id": "C040",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "Steam touches the underside of a pot lid that is cooler than the steam. Which phase change happens there: condensation or evaporation? Answer condensation or evaporation.",
+    "expected_answer": "condensation"
+  },
+  {
+    "id": "C041",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "Two pairs of shoes are identical except that one has textured soles and the other smooth soles. On an icy sidewalk, which generally offers better traction? Answer textured or smooth.",
+    "expected_answer": "textured"
+  },
+  {
+    "id": "C042",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A fan blows indoor air outward through an open window. Another window is open on the opposite wall. Is outdoor air more likely to enter through the second window or be prevented from entering entirely? Answer enter or prevented.",
+    "expected_answer": "enter"
+  },
+  {
+    "id": "C043",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A flashlight is dim because its rechargeable batteries are nearly empty. You have a charger and fresh paint. Which action addresses the cause of dimness? Answer recharge or paint.",
+    "expected_answer": "recharge"
+  },
+  {
+    "id": "C044",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A glass bottle will be frozen with water inside. Because water expands as it freezes, should you leave empty space at the top or fill it to the brim? Answer space or brim.",
+    "expected_answer": "space"
+  },
+  {
+    "id": "C045",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A cold metal can and a warm metal can are placed in the same humid room. On which can is condensation more likely to form first? Answer cold or warm.",
+    "expected_answer": "cold"
+  },
+  {
+    "id": "C046",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A ceramic mug and a thin metal cup hold equally hot tea. Assuming comparable shape and thickness, which material conducts heat to the outside faster? Answer metal or ceramic.",
+    "expected_answer": "metal"
+  },
+  {
+    "id": "C047",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A car is stuck in mud because its wheels cannot grip the ground. Which addition is more likely to improve traction: traction mats or oil? Answer mats or oil.",
+    "expected_answer": "mats"
+  },
+  {
+    "id": "C048",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A green plant is kept in darkness for weeks but receives enough water. Which essential process is directly limited by lack of light: photosynthesis or absorption of water by roots? Answer photosynthesis or absorption.",
+    "expected_answer": "photosynthesis"
+  },
+  {
+    "id": "C049",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "You carry a nearly full uncovered cup of hot tea across uneven ground. Which action generally reduces sudden sloshing: move slowly with steady steps or run quickly? Answer slowly or run.",
+    "expected_answer": "slowly"
+  },
+  {
+    "id": "C050",
+    "category": "commonsense",
+    "difficulty": "hard",
+    "question": "A heated room has an open window during a cold windy night. The heater runs at the same setting. Which change is more likely to reduce heat loss: close the window or open it wider? Answer close or open.",
+    "expected_answer": "close"
+  }
+]
